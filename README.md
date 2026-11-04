@@ -6,7 +6,7 @@
 
 [![Tests](https://github.com/bee-san/monthly-top-llm/actions/workflows/tests.yml/badge.svg)](https://github.com/bee-san/monthly-top-llm/actions/workflows/tests.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
-[![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
 
 [Quick start](#quick-start) · [Selection controls](#selection-controls) · [Scheduling](#scheduling) · [Contributing](CONTRIBUTING.md)
 
